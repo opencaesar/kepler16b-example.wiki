@@ -1,4 +1,4 @@
 ## Table of Contents
 
-- [[Home]]
+- [[Kepler16b|Home]]
 - [[Objectives]]
